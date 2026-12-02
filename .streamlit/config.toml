@@ -1,0 +1,9 @@
+[theme]
+primaryColor = "#E4572E"
+
+[server]
+headless = true
+maxUploadSize = 500
+
+[browser]
+gatherUsageStats = false

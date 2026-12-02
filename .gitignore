@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Virtual environments (including the old one at the repo root)
+.venv/
+venv/
+/Lib/
+/Include/
+/Scripts/
+/etc/
+/share/
+/pyvenv.cfg
+
+# Local settings and data
+.env
+data/
+models/*.task
+*.dat
+*.log
+recordings/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
